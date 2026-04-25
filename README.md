@@ -1,6 +1,6 @@
 # 🍕 Pizza Restaurant Landing Page
 
-A vibrant and responsive landing page for a pizza restaurant.
+A vibrant and conversion-focused landing page designed to help restaurants attract more customers and increase orders.
 
 ## 🚀 Features
 - Responsive layout
@@ -14,10 +14,11 @@ A vibrant and responsive landing page for a pizza restaurant.
 - JavaScript
 
 ## 📸 Preview
-(Add a screenshot here)
+<img width="1903" height="909" alt="IMG_PIZZARIA" src="https://github.com/user-attachments/assets/308a7915-47e5-4668-b3c5-02bc1ea40e05" />
+
 
 ## 🔗 Live Demo
-(Add your live link here)
+https://lucaspazguidi.github.io/pizza-landing-page/
 
 ## 📌 Notes
 Concept project created to demonstrate front-end skills.
